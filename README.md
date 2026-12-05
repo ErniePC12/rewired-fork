@@ -2,9 +2,11 @@
 
 A dark, minimal, terminal-inspired Hugo theme.
 
-![Rewired home](https://raw.githubusercontent.com/riglegit/rewired/main/images/screenshot.jpg)
+I am making some changes to this theme to tailor it to my colors, and some other edits.
 
-## Features
+<!-- ![Rewired home](https://raw.githubusercontent.com/riglegit/rewired/main/images/screenshot.jpg) -->
+
+<!-- ## Features
 
 - Multilingual support
 - Blog layout with filters and pagination
@@ -32,7 +34,7 @@ To use this theme in your own Hugo site, you can start from:
 
 ```bash
 cp themes/rewired/hugo.example.toml hugo.toml
-```
+``` -->
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
