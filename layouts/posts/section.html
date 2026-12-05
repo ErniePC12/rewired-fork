@@ -88,7 +88,7 @@
                     {{ with .Description }}
                       {{ . }}
                     {{ else }}
-                      {{ .Summary | plainify | truncate 150 }}
+                      {{ .Summary | plainify | truncate 100 }} 
                     {{ end }}
                   </span>
 

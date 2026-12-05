@@ -20,7 +20,7 @@
   --red: #ff5555;
   --yellow: #f1fa8c;
 
-  --content-width: 980px;
+  --content-width: 900px; //980px
   --article-width: 820px;
   --topbar-gap: 2rem;
 }
