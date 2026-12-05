@@ -170,6 +170,10 @@
   color: var(--cyan);
 }
 
+.projects-card__status--retired {
+  color: var(--red);
+}
+
 .projects-card__arrow {
   color: var(--pink);
   font-size: 1.6rem;

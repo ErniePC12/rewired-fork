@@ -5,7 +5,7 @@ draft: true
 description: ""
 icon: "fa-solid fa-cube"
 accent: "purple" # purple, cyan, orange, red, green; also supports hex colors
-status: "active" # paused, active, completed
+status: "active" # paused, active, completed, retired
 tags: []
 projectUrl: ""
 

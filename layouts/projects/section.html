@@ -49,6 +49,15 @@
     >
       {{ i18n "status_completed" }}
     </button>
+    
+    <button
+      class="projects-filter"
+      type="button"
+      data-project-filter="retired"
+      aria-pressed="false"
+    >
+      {{ i18n "status_retired" }}
+    </button>
   </div>
 
   {{ if $projects }}

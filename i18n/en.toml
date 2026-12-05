@@ -52,6 +52,9 @@ other = "paused"
 [status_completed]
 other = "completed"
 
+[status_retired]
+other = "retired"
+
 [blog_filters]
 other = "Blog filters"
 
