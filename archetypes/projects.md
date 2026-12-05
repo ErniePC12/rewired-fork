@@ -1,5 +1,5 @@
 ---
-title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+title: '{{ replace .File.ContentBaseName "-" " " | title }}'
 date: {{ .Date }}
 draft: true
 description: ""
@@ -8,4 +8,19 @@ accent: "purple" # purple, cyan, orange, red, green; also supports hex colors
 status: "active" # paused, active, completed
 tags: []
 projectUrl: ""
+
 ---
+
+#### What does it do?
+
+
+#### Why did you do it?
+
+
+#### How does it work?
+
+
+#### Extra Features
+
+
+#### Where is it now?
