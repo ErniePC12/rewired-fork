@@ -20,7 +20,8 @@
 }
 
 .site-footer a {
-  color: var(--pink);
+  color: var(--cornflower);
+/*  color: var(--pink); */
   font-weight: 600;
 }
 

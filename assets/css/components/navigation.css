@@ -1,7 +1,8 @@
 /* Navigation */
 
 .site-header {
-  margin-bottom: 2.75rem;
+  margin-bottom: 1.75rem;
+/*  margin-bottom: 2.75rem; */
 }
 
 .topbar__inner,
@@ -29,6 +30,8 @@
 }
 
 .topbar__lang {
+/* Remove Language */
+  display:none;
   flex-shrink: 0;
   gap: 0.75rem;
 }
@@ -47,13 +50,15 @@
   font-size: 1.02rem;
   line-height: 1.2;
   transition: color 140ms ease, text-shadow 140ms ease;
+  text-transform: capitalize;
 }
 
 .topbar__link:hover,
 .topbar__lang-link:hover,
 .topbar__link.is-active,
 .topbar__lang-link.is-active {
-  color: var(--pink);
+  color: var(--cornflower);
+/*  color: var(--pink); */
 }
 
 .topbar__link.is-active,
@@ -69,7 +74,8 @@
   bottom: -0.7rem;
   width: 100%;
   height: 2px;
-  background: var(--pink);
+  background: var(--cyan);
+/*  background: var(--pink); */
   border-radius: 999px;
-  box-shadow: 0 0 10px rgba(255, 121, 198, 0.45);
+/*  box-shadow: 0 0 10px rgba(255, 121, 198, 0.45); */
 }

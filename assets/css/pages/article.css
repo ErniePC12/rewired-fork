@@ -22,11 +22,12 @@
 
 .page__title {
   margin: 0;
-  color: var(--pink);
+  color: var(--cornflower);
+/*  color: var(--pink); */
   font-size: clamp(2.1rem, 5vw, 3.35rem);
   line-height: 1.1;
   letter-spacing: -0.06em;
-  text-shadow: 0 0 24px rgba(255, 121, 198, 0.2);
+/*  text-shadow: 0 0 24px rgba(255, 121, 198, 0.2); */
 }
 
 .page__meta {
@@ -164,7 +165,7 @@
 }
 
 .page__content table {
-  width: 100%;
+  width: 80%; // 100%
   border-collapse: collapse;
   margin: 1rem 0;
   font-size: 0.9rem;
@@ -177,7 +178,7 @@
 }
 
 .page__content th {
-  color: var(--pink);
+  color: var(--yellow);
   background: rgba(40, 42, 54, 0.35);
 }
 
@@ -191,7 +192,7 @@
 .content-figure img,
 .page__content img {
   display: block;
-  width: 100%;
+  width: 80%; // 100%
   border: 1px solid var(--line);
   background: rgba(17, 18, 26, 0.8);
 }

@@ -1,5 +1,6 @@
 .cursor,
 .site-footer__cursor {
+  display: none;
   color: var(--cyan);
   animation: cursor-blink 1.15s steps(2, start) infinite;
 }
@@ -22,10 +23,16 @@
   font-size: 1.35rem;
   line-height: 1.2;
   letter-spacing: -0.03em;
+  text-transform: capitalize;
 }
 
 .section-title--pink {
-  color: var(--pink);
+  color: var(--pink); 
+}
+
+.section-title--cyan {
+  color: var(--cyan);
+  text-transform: capitalize;
 }
 
 .empty-state {

@@ -10,11 +10,14 @@
 
 .blog-title {
   margin: 0;
-  color: var(--pink);
-  font-size: clamp(2.4rem, 6vw, 4rem);
+  color: var(--cornflower);
+/*.   color: var(--pink); */
+  font-size: clamp(2.1rem, 5vw, 3.35rem);
+/*  font-size: clamp(2.4rem, 6vw, 4rem); */
   line-height: 1;
   letter-spacing: -0.06em;
-  text-shadow: 0 0 24px rgba(255, 121, 198, 0.2);
+  text-transform: capitalize;
+/*  text-shadow: 0 0 24px rgba(255, 121, 198, 0.2); */
 }
 
 .blog-description {
@@ -113,7 +116,8 @@
 }
 
 .blog-card__title {
-  color: var(--pink);
+  color: var(--text);
+/#  color: var(--pink); #/
   font-weight: 700;
 }
 
