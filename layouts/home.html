@@ -60,7 +60,7 @@
 {{ end }}
 
 <section class="home-section home-posts" aria-labelledby="latest-posts-title">
-	<h2 id="latest-posts-title" class="section-title section-title--pink">
+	<h2 id="latest-posts-title" class="section-title section-title--cyan">
 		{{ i18n "latest_posts" }}
 	</h2>
 
@@ -71,7 +71,7 @@
 			{{ range $posts }}
 				<a class="post-row" href="{{ .RelPermalink }}">
 					<time class="post-row__date" datetime="{{ .Date.Format "2006-01-02" }}">
-						{{ .Date.Format "2006-01-02" }}
+						{{ .Date.Format "01/02/2006" }}
 					</time>
 					<span class="post-row__separator" aria-hidden="true">|</span>
 					<span class="post-row__title">{{ .Title }}</span>
@@ -123,9 +123,7 @@
 					</span>
 
 					<span class="project-row__name">{{ .Title }}</span>
-
 					<span class="project-row__separator" aria-hidden="true">|</span>
-
 					<span class="project-row__description">
 						{{ with .Description }}
 							{{ . }}
@@ -133,7 +131,6 @@
 							{{ .Summary | plainify | truncate 90 }}
 						{{ end }}
 					</span>
-
 					<span class="project-row__arrow" aria-hidden="true">→</span>
 				</a>
 			{{ end }}
