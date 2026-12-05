@@ -4,6 +4,8 @@ A dark, minimal, terminal-inspired Hugo theme.
 
 I am making some changes to this theme to tailor it to my colors, and some other edits.
 
+[Rewired home](https://github.com/riglegit/rewired)
+
 <!-- ![Rewired home](https://raw.githubusercontent.com/riglegit/rewired/main/images/screenshot.jpg) -->
 
 <!-- ## Features
