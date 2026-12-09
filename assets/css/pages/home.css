@@ -151,6 +151,7 @@
 
 .post-row__date {
   color: var(--green);
+  text-align: right;
   white-space: nowrap;
 }
 
@@ -178,7 +179,8 @@
 
 .project-row {
   --project-accent: var(--purple);
-  grid-template-columns: 1.7rem minmax(8.5rem, 11rem) 1rem 1fr auto;
+  grid-template-columns: 1.5rem minmax(11rem, 12rem) 1rem 1fr auto;
+  /* grid-template-columns: 1.7rem minmax(8.5rem, 11rem) 1rem 1fr auto; */
 }
 
 .project-row__icon,
@@ -211,6 +213,7 @@
 .project-row:hover .project-row__icon,
 .project-row:hover .project-row__name,
 .project-row:hover .project-row__arrow {
-  color: var(--pink);
+  color: var(--purple);
+  /* color: var(--pink); */
   text-shadow: 0 0 12px rgba(255, 121, 198, 0.32);
 }

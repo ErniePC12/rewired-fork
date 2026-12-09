@@ -177,7 +177,8 @@
 }
 
 .projects-card__arrow {
-  color: var(--pink);
+  /* color: var(--pink); */
+  color: var(--cornflower);
   font-size: 1.6rem;
 }
 
