@@ -20,7 +20,7 @@ other = "tags"
 other = "categories"
 
 [back_to_blog]
-other = "back to blog"
+other = "back to blog listing"
 
 [words]
 other = "words"
