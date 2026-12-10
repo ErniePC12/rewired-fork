@@ -110,7 +110,7 @@
 }
 
 .page__content h3 {
-  color: var(--pink);
+  color: var(--orange);
   font-size: 1rem;
 }
 
@@ -125,7 +125,8 @@
 }
 
 .page__content a:hover {
-  color: var(--pink);
+  color: var(--purple);
+  /* color: var(--pink); */
 }
 
 .page__content ul,
@@ -220,7 +221,8 @@
 /* Next post */
 
 .next-post {
-  display: grid;
+  display: none; 
+  /* display: grid; */
   grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: 1rem;
