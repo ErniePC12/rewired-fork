@@ -22,6 +22,7 @@ body {
     Consolas,
     "Liberation Mono",
     monospace;
+    font-display: block;
   line-height: 1.65;
 }
 
