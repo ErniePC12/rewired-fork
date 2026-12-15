@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $projects := .RegularPages.ByDate.Reverse }}
+{{ $projects := .RegularPages.ByTitle }}
 <section class="projects-page" aria-labelledby="projects-title" data-projects-page>
   <header class="projects-header">
     <h1 id="projects-title" class="projects-title">
@@ -125,9 +125,9 @@
                 {{ i18n (printf "status_%s" $status) }}
               </span>
 
-              <time datetime="{{ .Date.Format "2006-01-02" }}">
+              <!-- <time datetime="{{ .Date.Format "2006-01-02" }}">
                 {{ .Date.Format "2006-01-02" }}
-              </time>
+              </time> -->
             </span>
 
             <span class="projects-card__arrow" aria-hidden="true">→</span>
