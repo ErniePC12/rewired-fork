@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $projects := .RegularPages.ByTitle }}
+{{ $projects := .RegularPages.ByDate }}
 
 <section class="projects-page" aria-labelledby="projects-title" data-projects-page>
   <header class="projects-header">
@@ -88,7 +88,11 @@
 
         {{ $url := .Params.projectUrl | default .RelPermalink }}
         {{ $external := hasPrefix $url "http" }}
-
+		
+		{{ if .Draft }}
+			{{ $accentValue = printf "var(--yellow)" }}
+		{{ end }}
+		
         <article
           class="projects-card"
           data-project-card
@@ -139,7 +143,7 @@
               </span>
 
               <!-- <time datetime="{{ .Date.Format "2006-01-02" }}">
-                {{ .Date.Format "2006-01-02" }}
+                {{ .Date.Format "01/02/2006" }}
               </time> -->
             </span>
 
