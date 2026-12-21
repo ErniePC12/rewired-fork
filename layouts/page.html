@@ -4,6 +4,8 @@
 {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
 {{ $dateHuman := .Date | time.Format "01/02/2006" }}
 {{ $postsPage := site.GetPage "/posts" }}
+{{ $projectsPage := site.GetPage "/projects" }}
+{{ $notesPage := site.GetPage "/notes" }}
 
 {{ $next := .NextInSection }}
 {{ if not $next }}
@@ -11,10 +13,19 @@
 {{ end }}
 
 <article class="page {{ if $isPost }}page--post{{ end }}">
-	{{ if and $isPost $postsPage }}
+
+	{{ if strings.HasPrefix .RelPermalink "/posts/" }}
 		<a class="page__back" href="{{ $postsPage.RelPermalink }}">
 			← {{ i18n "back_to_blog" }}
 		</a>
+	{{ else if strings.HasPrefix .RelPermalink "/projects/" }}
+		<a class="page__back" href="{{ $projectsPage.RelPermalink }}"> 
+			← {{ i18n "back_to_projects" }}
+		</a>
+	{{ else if strings.HasPrefix .RelPermalink "/notes/" }}
+		<a class="page__back" href="{{ $notesPage.RelPermalink }}">
+			← {{ i18n "back_to_notes" }}
+		</a> 
 	{{ end }}
 
 	<header class="page__header">
