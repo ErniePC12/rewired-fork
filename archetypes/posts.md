@@ -4,7 +4,7 @@ date: {{ .Date }}
 draft: true
 description: ''
 tags: []
-categories: [] # 'Mental Notes'
+categories: [] # 'Mental Notes','Internet Finds'
 
 # If what I write is long enough, 
 # use the table of contents
