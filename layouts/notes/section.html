@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $projects := .RegularPages.ByTitle }}
+
 <section class="projects-page" aria-labelledby="projects-title" data-projects-page>
   <header class="projects-header">
     <h1 id="projects-title" class="projects-title">
@@ -9,6 +10,9 @@
     {{ with .Description }}
       <p class="projects-description">{{ . }}</p>
     {{ end }}
+	{{ if strings.HasPrefix .RelPermalink "/notes/" }}
+		<p class="projects-description">{{ i18n "notesDescriptions" }}</p>
+	{{ end }}
   </header>
 
   <div style="display: none;" class="projects-filters" aria-label="{{ i18n "project_filters" }}">

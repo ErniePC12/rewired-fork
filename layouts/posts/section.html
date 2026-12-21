@@ -26,6 +26,9 @@
     {{ with .Description }}
       <p class="blog-description">{{ . }}</p>
     {{ end }}
+	{{ if strings.HasPrefix .RelPermalink "/posts/" }}
+		<p class="projects-description">{{ i18n "postsDescriptions" }}</p>
+	{{ end }}
   </header>
 
   <div class="blog-layout">

@@ -9,6 +9,9 @@
     {{ with .Description }}
       <p class="projects-description">{{ . }}</p>
     {{ end }}
+	{{ if strings.HasPrefix .RelPermalink "/projects/" }}
+		<p class="projects-description">{{ i18n "projectsDescriptions" }}</p>
+	{{ end }}
   </header>
 
   <div class="projects-filters" aria-label="{{ i18n "project_filters" }}">
