@@ -176,10 +176,15 @@
   color: var(--red);
 }
 
+.projects-card__status--notes {
+  color: var(--gold);
+}
+
 .projects-card__arrow {
   /* color: var(--pink); */
   color: var(--cornflower);
   font-size: 1.6rem;
+  align-content: center;
 }
 
 .projects-card:hover .projects-card__title,
