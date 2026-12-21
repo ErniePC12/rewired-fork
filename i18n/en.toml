@@ -16,6 +16,15 @@ other = "No projects published yet."
 [no_notes]
 other = "No AI notes published yet."
 
+[postsDescriptions]
+other = "A collection of passing thoughts on various topics, along with notes I’ve saved to revisit later."
+
+[projectsDescriptions]
+other = "I’ve developed several initiatives, though many can’t be shared in full because of the sensitive nature of their scope. I can, however, explain the underlying concepts and how they work, which I hope will provide useful context."
+
+[notesDescriptions]
+other = "These are exported conversations I’ve had with an AI, which I often use to think through ideas and explore different perspectives. Since I typically use a private browsing window, I save conversations when they develop into something worth revisiting.  Most of my questions are straightforward, but occasionally a deeper line of thought leads to ideas I find especially compelling."
+
 [tags]
 other = "tags"
 
@@ -24,6 +33,12 @@ other = "categories"
 
 [back_to_blog]
 other = "back to blog listing"
+
+[back_to_projects]
+other = "back to projects listing"
+
+[back_to_notes]
+other = "back to notes listing"
 
 [words]
 other = "words"
