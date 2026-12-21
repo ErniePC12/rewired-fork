@@ -2,16 +2,19 @@
 other = "subnodes"
 
 [latest_posts]
-other = "latest writings"
+other = "latest writings and thoughts"
 
 [projects]
-other = "projects"
+other = "projects i've worked on"
 
 [no_posts]
 other = "No posts published yet."
 
 [no_projects]
 other = "No projects published yet."
+
+[no_notes]
+other = "No AI notes published yet."
 
 [tags]
 other = "tags"
@@ -54,6 +57,9 @@ other = "completed"
 
 [status_retired]
 other = "retired"
+
+[status_notes]
+other = "notes"
 
 [blog_filters]
 other = "Blog filters"
